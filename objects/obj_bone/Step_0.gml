@@ -1,0 +1,1 @@
+aplica_dano(1, 0)

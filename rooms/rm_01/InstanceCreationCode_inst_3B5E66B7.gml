@@ -1,0 +1,1 @@
+minha_acao = colocando_camera_path
